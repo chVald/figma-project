@@ -43,7 +43,7 @@
 }
 .hero{
     height: 60vh;
-    background-image: url("../images/hero-banner1.png");
+    background-image: url('../images/hero-banner1.png');
     background-size: cover;
     color: white;
 }
